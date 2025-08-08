@@ -2,6 +2,8 @@
 
 A browser-based editor that reconstructs diagrams from images using visual detection, manual annotation, and vector overlay export. It enables pixel-accurate reproduction of technical diagrams and exports them as structured data and code for downstream use.
 
+> Project status: Work-in-progress (WIP). This is a wishlist/experimental project and not yet complete. Some features are scaffolds or prototypes and may be partially implemented or unstable. Community help to fix, complete, and harden the implementation is very welcome.
+
 
 ## 1. Project Overview
 
@@ -160,7 +162,7 @@ Build
   - Converts the overlay to an n8n-compatible workflow structure
 
 
-## Extensibility & Roadmap
+## Extensibility \u0026 Roadmap
 
 - Detection
   - Drop in OpenCV.js (WebWorker) to improve circle/rect/line detection, Hough transforms, contour analysis
@@ -174,6 +176,15 @@ Build
 - Agentic auto-correction (MCP)
   - Integrate Playwright MCP agents to iteratively adjust nodes/connectors based on diff feedback
 
+
+## Contributing
+
+Contributions are welcome. If you'd like to help stabilize features, complete missing pieces, or improve detection/verification:
+- Open an issue describing the bug/feature and proposed approach
+- Submit a PR with focused changes and clear testing steps
+- Areas especially helpful: OpenCV.js-based detection, geometry diff/IoU, TSX parsing for verification, pixel-level diff integration, state management refactor (Zustand/Redux), and MCP-driven auto-correction
+
+This codebase is shared in the spirit of "it works on my machine" prototypes—expect rough edges. Your improvements will help make it production-ready.
 
 ## Why Diagram Cloner?
 
